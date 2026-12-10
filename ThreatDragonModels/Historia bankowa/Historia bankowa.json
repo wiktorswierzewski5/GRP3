@@ -294,7 +294,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Dodatkowa autoryzacja",
+              "name": "Autoryzacja",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -308,7 +308,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              "Dodatkowa autoryzacja"
+              "Autoryzacja"
             ],
             "id": "40f53acf-6286-424f-8007-f238c508b8e9",
             "source": {
@@ -316,15 +316,15 @@
               "y": 240
             },
             "target": {
-              "x": 680,
-              "y": 340
+              "cell": "aaf5b4ab-2ff4-4bef-b88f-2c6753577108",
+              "port": "00212f14-0f7d-433a-9863-b2871e3e0bf5"
             }
           },
           {
             "shape": "flow",
             "attrs": {
               "line": {
-                "stroke": "#333333",
+                "stroke": "red",
                 "targetMarker": {
                   "name": "block"
                 },
@@ -340,31 +340,55 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Flow",
-              "name": "Data Flow",
+              "name": "Informacja o histor",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "isBidirectional": false,
               "isEncrypted": false,
               "isPublicNetwork": false,
               "protocol": "",
-              "threats": [],
+              "threats": [
+                {
+                  "id": "ff827b00-b65a-49e7-9402-dd6f59f0275c",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Tampering",
+                  "description": "Provide a description for this threat",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": true,
+                  "number": 1,
+                  "score": ""
+                }
+              ],
               "trustBoundaryIds": []
             },
             "labels": [
-              "Data Flow"
+              "Informacja o histor"
             ],
-            "id": "d5a7f3a9-b5d2-4130-baf9-0caeaef133e9",
+            "id": "02b69fa6-d971-4951-8278-ada6bcd28959",
             "source": {
-              "x": 800,
-              "y": 342
+              "x": 820,
+              "y": 355
             },
             "target": {
-              "x": 950,
-              "y": 170
-            }
+              "cell": "4c16d488-72d3-4ab9-8a2a-ad9f18299d19",
+              "port": "49427b69-64b7-49ac-abe0-4d3e02987833"
+            },
+            "vertices": [
+              {
+                "x": 880,
+                "y": 280
+              },
+              {
+                "x": 990,
+                "y": 50
+              }
+            ]
           },
           {
             "position": {
@@ -732,8 +756,8 @@
           },
           {
             "position": {
-              "x": 680,
-              "y": 310
+              "x": 700,
+              "y": 322
             },
             "size": {
               "width": 120,
@@ -741,7 +765,7 @@
             },
             "attrs": {
               "text": {
-                "text": "Historia aktywności"
+                "text": "Baza Danych"
               },
               "topLine": {
                 "strokeWidth": 1.5,
@@ -820,27 +844,27 @@
               "items": [
                 {
                   "group": "top",
-                  "id": "592de780-cc82-4e52-ada1-d93ccf451ae2"
+                  "id": "bdd34efb-c471-4f2a-9c82-bbb00b3929f3"
                 },
                 {
                   "group": "right",
-                  "id": "6fc293a0-e82d-4aab-bbc0-c8031d30f59d"
+                  "id": "038baf41-5397-47a0-a5f6-02a597e7de2e"
                 },
                 {
                   "group": "bottom",
-                  "id": "1f209d7e-81dc-48bd-a6ce-26958c25a0f6"
+                  "id": "33271abd-f800-45bc-842f-0c3cac2bc5ee"
                 },
                 {
                   "group": "left",
-                  "id": "48406910-a42f-46f8-9a81-41b4d5a9b07a"
+                  "id": "00212f14-0f7d-433a-9863-b2871e3e0bf5"
                 }
               ]
             },
-            "id": "3c1d6d24-6117-4956-8682-62969f163a32",
-            "zIndex": 16,
+            "id": "aaf5b4ab-2ff4-4bef-b88f-2c6753577108",
+            "zIndex": 18,
             "data": {
               "type": "tm.Store",
-              "name": "Historia aktywności",
+              "name": "Baza Danych",
               "description": "",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -853,139 +877,12 @@
               "storesInventory": false,
               "threats": []
             }
-          },
-          {
-            "position": {
-              "x": 862,
-              "y": 20.000000000000142
-            },
-            "size": {
-              "width": 160,
-              "height": 140
-            },
-            "attrs": {
-              "text": {
-                "text": "Autoryzacja"
-              },
-              "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
-                "strokeDasharray": null
-              }
-            },
-            "visible": true,
-            "shape": "process",
-            "ports": {
-              "groups": {
-                "top": {
-                  "position": "top",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "right": {
-                  "position": "right",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "bottom": {
-                  "position": "bottom",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                },
-                "left": {
-                  "position": "left",
-                  "attrs": {
-                    "circle": {
-                      "r": 4,
-                      "magnet": true,
-                      "stroke": "#5F95FF",
-                      "strokeWidth": 1,
-                      "fill": "#fff",
-                      "style": {
-                        "visibility": "hidden"
-                      }
-                    }
-                  }
-                }
-              },
-              "items": [
-                {
-                  "group": "top",
-                  "id": "abba2c02-fa5c-4eef-bc32-5d18eee589a4"
-                },
-                {
-                  "group": "right",
-                  "id": "56a7ee81-765c-41f0-9af3-cacfe2bd82b7"
-                },
-                {
-                  "group": "bottom",
-                  "id": "196fa8aa-64c2-48d4-9521-84e784d0c0f8"
-                },
-                {
-                  "group": "left",
-                  "id": "05abbdd4-600c-4622-abb4-f6fa39706b0c"
-                }
-              ]
-            },
-            "id": "f7cdef24-6cfa-451f-ac18-3486006e3eea",
-            "zIndex": 17,
-            "data": {
-              "type": "tm.Process",
-              "name": "Autoryzacja",
-              "description": "",
-              "outOfScope": false,
-              "isTrustBoundary": false,
-              "reasonOutOfScope": "",
-              "hasOpenThreats": false,
-              "handlesCardPayment": false,
-              "handlesGoodsOrServices": false,
-              "isWebApplication": false,
-              "privilegeLevel": "",
-              "threats": []
-            },
-            "tools": {
-              "items": [
-                "boundary",
-                "button-remove"
-              ],
-              "name": null
-            }
           }
         ]
       }
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 0
+    "threatTop": 1
   }
 }
