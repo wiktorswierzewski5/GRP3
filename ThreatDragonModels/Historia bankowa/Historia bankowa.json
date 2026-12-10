@@ -216,8 +216,8 @@
                 "y": 30
               },
               {
-                "x": 240,
-                "y": 70
+                "x": 180,
+                "y": 90
               }
             ]
           },
@@ -632,8 +632,8 @@
                 "text": "Frontend aplikacji"
               },
               "body": {
-                "stroke": "red",
-                "strokeWidth": 2.5,
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
                 "strokeDasharray": null
               }
             },
@@ -730,26 +730,12 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": true,
+              "hasOpenThreats": false,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": [
-                {
-                  "id": "6c80f308-dfd2-40c5-a2f1-77efc0f5c6d8",
-                  "title": "New STRIDE threat",
-                  "status": "Open",
-                  "severity": "TBD",
-                  "type": "Spoofing",
-                  "description": "Provide a description for this threat",
-                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
-                  "modelType": "STRIDE",
-                  "new": true,
-                  "number": 8,
-                  "score": ""
-                }
-              ]
+              "threats": []
             }
           },
           {
@@ -1105,6 +1091,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 8
+    "threatTop": 10
   }
 }
