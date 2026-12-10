@@ -212,8 +212,12 @@
             },
             "vertices": [
               {
-                "x": 330,
-                "y": 90
+                "x": 100,
+                "y": 30
+              },
+              {
+                "x": 240,
+                "y": 70
               }
             ]
           },
@@ -460,7 +464,12 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [],
+              "threatFrequency": {
+                "tampering": 0,
+                "informationDisclosure": 0,
+                "denialOfService": 0
+              }
             },
             "labels": [
               "Informacja o transakcjach"
@@ -475,6 +484,10 @@
               "port": "49427b69-64b7-49ac-abe0-4d3e02987833"
             },
             "vertices": [
+              {
+                "x": 880,
+                "y": 190
+              },
               {
                 "x": 1050,
                 "y": 130
@@ -619,8 +632,8 @@
                 "text": "Frontend aplikacji"
               },
               "body": {
-                "stroke": "#333333",
-                "strokeWidth": 1.5,
+                "stroke": "red",
+                "strokeWidth": 2.5,
                 "strokeDasharray": null
               }
             },
@@ -717,12 +730,26 @@
               "outOfScope": false,
               "isTrustBoundary": false,
               "reasonOutOfScope": "",
-              "hasOpenThreats": false,
+              "hasOpenThreats": true,
               "handlesCardPayment": false,
               "handlesGoodsOrServices": false,
               "isWebApplication": false,
               "privilegeLevel": "",
-              "threats": []
+              "threats": [
+                {
+                  "id": "6c80f308-dfd2-40c5-a2f1-77efc0f5c6d8",
+                  "title": "New STRIDE threat",
+                  "status": "Open",
+                  "severity": "TBD",
+                  "type": "Spoofing",
+                  "description": "Provide a description for this threat",
+                  "mitigation": "Provide remediation for this threat or a reason if status is N/A",
+                  "modelType": "STRIDE",
+                  "new": true,
+                  "number": 8,
+                  "score": ""
+                }
+              ]
             }
           },
           {
@@ -1078,6 +1105,6 @@
     ],
     "diagramTop": 1,
     "reviewer": "",
-    "threatTop": 4
+    "threatTop": 8
   }
 }
